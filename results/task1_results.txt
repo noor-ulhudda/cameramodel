@@ -1,0 +1,10 @@
+Task 1: Projection Matrix Estimation Results
+==================================================
+
+Estimated Projection Matrix M (3x4):
+[    0.458276,    -0.294742,    -0.013957,     0.004026]
+[   -0.050856,    -0.054585,    -0.541060,    -0.052376]
+[    0.109010,     0.178345,    -0.044268,     0.596820]
+
+Average Reprojection Error: 0.002227 pixels
+Number of point correspondences: 20
